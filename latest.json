@@ -1,40 +1,60 @@
 {
- "updated": "2026-12-04T18:01:51.579041-08:00",
+ "updated": "2026-12-05T02:32:17.753389-08:00",
  "errors": [
+  "GolfNow Legion Memorial Golf Course 2026-12-06: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
+  "GolfNow Salish Cliffs Golf Club 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
+  "GolfNow Discovery Bay Golf Club 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
+  "GolfNow Tolt Golf Club 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
+  "GolfNow Cedarcrest Golf Course 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
+  "GolfNow Camas Prairie Golf Course 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
+  "GolfNow Foster Golf Links (Airport) 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
+  "GolfNow Nile Shrine Golf Club 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
+  "GolfNow Eagles Pride Golf Course 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
+  "GolfNow Village Greens Golf Course 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Whispering Firs Golf Course 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Blue Boy West Golf Course 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
+  "GolfNow Lakeland Village Golf Course 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Highlands Golf Course - Tacoma 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Lynnwood Golf Course 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Allenmore Golf Course 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Port Ludlow Golf Resort 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
+  "GolfNow The Classic Golf Club 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow White Horse Golf Club 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Druids Glen Golf Club 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
+  "GolfNow Sunland Golf Club 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Walter E. Hall Golf Course 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
+  "GolfNow Twin Rivers Golf Course 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
+  "GolfNow Tumwater Valley Golf Club 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow High Cedars Golf Club 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
-  "GolfNow Village Greens Golf Course 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
-  "GolfNow The Classic Golf Club 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
+  "GolfNow Lake Spanaway Golf Course 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
+  "GolfNow Camaloch Golf Course 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Legion Memorial Golf Course 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Tapps Island Golf Club 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Oakbrook Golf Club 2026-12-12: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
-  "GolfNow Riverbend Golf Complex 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
+  "GolfNow Salish Cliffs Golf Club 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Gleneagle Golf Course 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Camas Prairie Golf Course 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow White Horse Golf Club 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
+  "GolfNow Eagles Pride Golf Course 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Allenmore Golf Course 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Cedarcrest Golf Course 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Druids Glen Golf Club 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Auburn Golf Course 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Tapps Island Golf Club 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
+  "GolfNow Whispering Firs Golf Course 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Blue Boy West Golf Course 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
-  "GolfNow Lynnwood Golf Course 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
+  "GolfNow Highlands Golf Course - Tacoma 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow High Cedars Golf Club 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Port Ludlow Golf Resort 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
+  "GolfNow Lynnwood Golf Course 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Walter E. Hall Golf Course 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Discovery Bay Golf Club 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
+  "GolfNow Riverbend Golf Complex 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Foster Golf Links (Airport) 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
-  "GolfNow Salish Cliffs Golf Club 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Village Greens Golf Course 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
+  "GolfNow The Classic Golf Club 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Legion Memorial Golf Course 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
+  "GolfNow Oakbrook Golf Club 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "Chronogolf Golf Club at Newcastle: 403 Client Error: Forbidden",
   "Chronogolf Gold Mountain: 403 Client Error: Forbidden",
   "Chronogolf Meadow Park: 403 Client Error: Forbidden",
@@ -71,24 +91,14 @@
    "note": ""
   },
   {
-   "course": "Tolt Golf Club",
+   "course": "Lynnwood Golf Course",
    "day": "2026-12-05",
-   "time": "08:00",
-   "price": 67.48,
+   "time": "08:07",
+   "price": 46.99,
    "holes": 18,
    "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2434-tolt-golf-club/search",
+   "book_url": "https://www.golfnow.com/tee-times/facility/17869-lynnwood-golf-course/search",
    "note": ""
-  },
-  {
-   "course": "White Horse Golf Club",
-   "day": "2026-12-05",
-   "time": "08:03",
-   "price": 66.49,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/4753-white-horse-golf-club/search",
-   "note": "cart incl."
   },
   {
    "course": "Discovery Bay Golf Club",
@@ -121,16 +131,6 @@
    "note": ""
   },
   {
-   "course": "Lynnwood Golf Course",
-   "day": "2026-12-05",
-   "time": "08:15",
-   "price": 46.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17869-lynnwood-golf-course/search",
-   "note": ""
-  },
-  {
    "course": "Discovery Bay Golf Club",
    "day": "2026-12-05",
    "time": "08:20",
@@ -154,7 +154,7 @@
    "course": "Tolt Golf Club",
    "day": "2026-12-05",
    "time": "08:20",
-   "price": 67.48,
+   "price": 61.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/2434-tolt-golf-club/search",
@@ -164,7 +164,7 @@
    "course": "White Horse Golf Club",
    "day": "2026-12-05",
    "time": "08:21",
-   "price": 72.99,
+   "price": 66.49,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/4753-white-horse-golf-club/search",
@@ -201,14 +201,14 @@
    "note": ""
   },
   {
-   "course": "White Horse Golf Club",
+   "course": "Lynnwood Golf Course",
    "day": "2026-12-05",
-   "time": "08:30",
-   "price": 72.99,
+   "time": "08:37",
+   "price": 46.99,
    "holes": 18,
    "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/4753-white-horse-golf-club/search",
-   "note": "cart incl."
+   "book_url": "https://www.golfnow.com/tee-times/facility/17869-lynnwood-golf-course/search",
+   "note": ""
   },
   {
    "course": "Port Ludlow Golf Resort",
@@ -219,16 +219,6 @@
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/3441-port-ludlow-golf-resort/search",
    "note": ""
-  },
-  {
-   "course": "White Horse Golf Club",
-   "day": "2026-12-05",
-   "time": "08:39",
-   "price": 57.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/4753-white-horse-golf-club/search",
-   "note": "cart incl."
   },
   {
    "course": "Discovery Bay Golf Club",
@@ -314,7 +304,7 @@
    "course": "Tolt Golf Club",
    "day": "2026-12-05",
    "time": "08:50",
-   "price": 67.99,
+   "price": 61.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/2434-tolt-golf-club/search",
@@ -341,6 +331,16 @@
    "note": ""
   },
   {
+   "course": "Cedarcrest Golf Course",
+   "day": "2026-12-05",
+   "time": "09:00",
+   "price": 47.99,
+   "holes": 18,
+   "source": "golfnow",
+   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
+   "note": ""
+  },
+  {
    "course": "Discovery Bay Golf Club",
    "day": "2026-12-05",
    "time": "09:00",
@@ -354,7 +354,7 @@
    "course": "Tolt Golf Club",
    "day": "2026-12-05",
    "time": "09:00",
-   "price": 67.48,
+   "price": 61.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/2434-tolt-golf-club/search",
@@ -401,13 +401,13 @@
    "note": ""
   },
   {
-   "course": "Allenmore Golf Course",
+   "course": "Nile Shrine Golf Club",
    "day": "2026-12-05",
-   "time": "09:09",
-   "price": 45.99,
+   "time": "09:08",
+   "price": 47.99,
    "holes": 18,
    "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/7063-allenmore-golf-course/search",
+   "book_url": "https://www.golfnow.com/tee-times/facility/15776-nile-shrine-golf-club/search",
    "note": ""
   },
   {
@@ -434,7 +434,7 @@
    "course": "Tolt Golf Club",
    "day": "2026-12-05",
    "time": "09:10",
-   "price": 67.48,
+   "price": 61.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/2434-tolt-golf-club/search",
@@ -461,36 +461,6 @@
    "note": ""
   },
   {
-   "course": "White Horse Golf Club",
-   "day": "2026-12-05",
-   "time": "09:15",
-   "price": 72.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/4753-white-horse-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Allenmore Golf Course",
-   "day": "2026-12-05",
-   "time": "09:18",
-   "price": 45.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/7063-allenmore-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Nile Shrine Golf Club",
-   "day": "2026-12-05",
-   "time": "09:18",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/15776-nile-shrine-golf-club/search",
-   "note": ""
-  },
-  {
    "course": "Discovery Bay Golf Club",
    "day": "2026-12-05",
    "time": "09:20",
@@ -514,7 +484,7 @@
    "course": "Salish Cliffs Golf Club",
    "day": "2026-12-05",
    "time": "09:20",
-   "price": 92.59,
+   "price": 101.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
@@ -571,16 +541,6 @@
    "note": "cart incl."
   },
   {
-   "course": "Allenmore Golf Course",
-   "day": "2026-12-05",
-   "time": "09:27",
-   "price": 45.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/7063-allenmore-golf-course/search",
-   "note": ""
-  },
-  {
    "course": "Camas Prairie Golf Course",
    "day": "2026-12-05",
    "time": "09:30",
@@ -604,7 +564,7 @@
    "course": "Salish Cliffs Golf Club",
    "day": "2026-12-05",
    "time": "09:30",
-   "price": 92.59,
+   "price": 101.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
@@ -701,16 +661,6 @@
    "note": ""
   },
   {
-   "course": "Nile Shrine Golf Club",
-   "day": "2026-12-05",
-   "time": "09:46",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/15776-nile-shrine-golf-club/search",
-   "note": ""
-  },
-  {
    "course": "Lakeland Village Golf Course",
    "day": "2026-12-05",
    "time": "09:48",
@@ -781,16 +731,6 @@
    "note": ""
   },
   {
-   "course": "Walter E. Hall Golf Course",
-   "day": "2026-12-05",
-   "time": "09:52",
-   "price": 46.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17870-walter-e-hall-golf-course/search",
-   "note": ""
-  },
-  {
    "course": "Lakeland Village Golf Course",
    "day": "2026-12-05",
    "time": "09:57",
@@ -824,7 +764,7 @@
    "course": "Village Greens Golf Course",
    "day": "2026-12-05",
    "time": "10:00",
-   "price": 20.48,
+   "price": 29.49,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/9395-village-greens-golf-course/search",
@@ -874,7 +814,7 @@
    "course": "Tolt Golf Club",
    "day": "2026-12-05",
    "time": "10:10",
-   "price": 67.48,
+   "price": 61.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/2434-tolt-golf-club/search",
@@ -944,20 +884,20 @@
    "course": "Tolt Golf Club",
    "day": "2026-12-05",
    "time": "10:20",
-   "price": 67.48,
+   "price": 56.48,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/2434-tolt-golf-club/search",
-   "note": ""
+   "note": "cart incl."
   },
   {
-   "course": "Lynnwood Golf Course",
+   "course": "Legion Memorial Golf Course",
    "day": "2026-12-05",
    "time": "10:22",
-   "price": 46.99,
+   "price": 44.99,
    "holes": 18,
    "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17869-lynnwood-golf-course/search",
+   "book_url": "https://www.golfnow.com/tee-times/facility/17868-legion-memorial-golf-course/search",
    "note": ""
   },
   {
@@ -1031,6 +971,16 @@
    "note": ""
   },
   {
+   "course": "The Classic Golf Club",
+   "day": "2026-12-05",
+   "time": "10:39",
+   "price": 47.99,
+   "holes": 18,
+   "source": "golfnow",
+   "book_url": "https://www.golfnow.com/tee-times/facility/410-the-classic-golf-club/search",
+   "note": ""
+  },
+  {
    "course": "Discovery Bay Golf Club",
    "day": "2026-12-05",
    "time": "10:40",
@@ -1054,7 +1004,7 @@
    "course": "Salish Cliffs Golf Club",
    "day": "2026-12-05",
    "time": "10:40",
-   "price": 92.59,
+   "price": 101.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
@@ -1124,7 +1074,7 @@
    "course": "Salish Cliffs Golf Club",
    "day": "2026-12-05",
    "time": "10:50",
-   "price": 92.59,
+   "price": 101.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
@@ -1141,16 +1091,6 @@
    "note": "cart incl."
   },
   {
-   "course": "Tolt Golf Club",
-   "day": "2026-12-05",
-   "time": "10:50",
-   "price": 67.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2434-tolt-golf-club/search",
-   "note": "cart incl."
-  },
-  {
    "course": "Lakeland Village Golf Course",
    "day": "2026-12-05",
    "time": "10:51",
@@ -1158,16 +1098,6 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/4024-lakeland-village-golf-course/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "White Horse Golf Club",
-   "day": "2026-12-05",
-   "time": "10:54",
-   "price": 72.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/4753-white-horse-golf-club/search",
    "note": "cart incl."
   },
   {
@@ -1199,16 +1129,6 @@
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/7062-sunland-golf-club/search",
    "note": "cart incl."
-  },
-  {
-   "course": "Walter E. Hall Golf Course",
-   "day": "2026-12-05",
-   "time": "11:00",
-   "price": 40.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17870-walter-e-hall-golf-course/search",
-   "note": ""
   },
   {
    "course": "Port Ludlow Golf Resort",
@@ -1291,6 +1211,16 @@
    "note": ""
   },
   {
+   "course": "Walter E. Hall Golf Course",
+   "day": "2026-12-05",
+   "time": "11:15",
+   "price": 48.99,
+   "holes": 18,
+   "source": "golfnow",
+   "book_url": "https://www.golfnow.com/tee-times/facility/17870-walter-e-hall-golf-course/search",
+   "note": ""
+  },
+  {
    "course": "Discovery Bay Golf Club",
    "day": "2026-12-05",
    "time": "11:20",
@@ -1324,7 +1254,7 @@
    "course": "Tolt Golf Club",
    "day": "2026-12-05",
    "time": "11:20",
-   "price": 67.48,
+   "price": 61.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/2434-tolt-golf-club/search",
@@ -1349,16 +1279,6 @@
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/4753-white-horse-golf-club/search",
    "note": "cart incl."
-  },
-  {
-   "course": "Allenmore Golf Course",
-   "day": "2026-12-05",
-   "time": "11:24",
-   "price": 45.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/7063-allenmore-golf-course/search",
-   "note": ""
   },
   {
    "course": "Lakeland Village Golf Course",
@@ -1401,16 +1321,6 @@
    "note": ""
   },
   {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-05",
-   "time": "11:30",
-   "price": 36.5,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
    "course": "Gleneagle Golf Course",
    "day": "2026-12-05",
    "time": "11:30",
@@ -1439,16 +1349,6 @@
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/7062-sunland-golf-club/search",
    "note": "cart incl."
-  },
-  {
-   "course": "Tolt Golf Club",
-   "day": "2026-12-05",
-   "time": "11:30",
-   "price": 67.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2434-tolt-golf-club/search",
-   "note": ""
   },
   {
    "course": "White Horse Golf Club",
@@ -1524,7 +1424,7 @@
    "course": "Salish Cliffs Golf Club",
    "day": "2026-12-05",
    "time": "11:40",
-   "price": 92.59,
+   "price": 101.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
@@ -1544,7 +1444,7 @@
    "course": "Tolt Golf Club",
    "day": "2026-12-05",
    "time": "11:40",
-   "price": 67.99,
+   "price": 61.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/2434-tolt-golf-club/search",
@@ -1581,6 +1481,16 @@
    "note": "cart incl."
   },
   {
+   "course": "Legion Memorial Golf Course",
+   "day": "2026-12-05",
+   "time": "11:45",
+   "price": 51.99,
+   "holes": 18,
+   "source": "golfnow",
+   "book_url": "https://www.golfnow.com/tee-times/facility/17868-legion-memorial-golf-course/search",
+   "note": ""
+  },
+  {
    "course": "Twin Rivers Golf Course",
    "day": "2026-12-05",
    "time": "11:45",
@@ -1608,16 +1518,6 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/3441-port-ludlow-golf-resort/search",
-   "note": ""
-  },
-  {
-   "course": "Whispering Firs Golf Course",
-   "day": "2026-12-05",
-   "time": "11:48",
-   "price": 44.89,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/8932-whispering-firs-golf-course/search",
    "note": ""
   },
   {
@@ -1664,7 +1564,7 @@
    "course": "Salish Cliffs Golf Club",
    "day": "2026-12-05",
    "time": "11:50",
-   "price": 92.59,
+   "price": 101.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
@@ -1708,16 +1608,6 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Lynnwood Golf Course",
-   "day": "2026-12-05",
-   "time": "11:52",
-   "price": 55.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17869-lynnwood-golf-course/search",
    "note": ""
   },
   {
@@ -1781,16 +1671,6 @@
    "note": ""
   },
   {
-   "course": "Gleneagle Golf Course",
-   "day": "2026-12-05",
-   "time": "12:00",
-   "price": 54.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/503-gleneagle-golf-course/search",
-   "note": "cart incl."
-  },
-  {
    "course": "High Cedars Golf Club",
    "day": "2026-12-05",
    "time": "12:00",
@@ -1801,10 +1681,20 @@
    "note": ""
   },
   {
+   "course": "Legion Memorial Golf Course",
+   "day": "2026-12-05",
+   "time": "12:00",
+   "price": 44.99,
+   "holes": 18,
+   "source": "golfnow",
+   "book_url": "https://www.golfnow.com/tee-times/facility/17868-legion-memorial-golf-course/search",
+   "note": ""
+  },
+  {
    "course": "Salish Cliffs Golf Club",
    "day": "2026-12-05",
    "time": "12:00",
-   "price": 92.59,
+   "price": 101.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
@@ -1824,7 +1714,7 @@
    "course": "Tolt Golf Club",
    "day": "2026-12-05",
    "time": "12:00",
-   "price": 67.48,
+   "price": 61.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/2434-tolt-golf-club/search",
@@ -1841,13 +1731,13 @@
    "note": ""
   },
   {
-   "course": "Cedarcrest Golf Course",
+   "course": "Legion Memorial Golf Course",
    "day": "2026-12-05",
    "time": "12:07",
-   "price": 33.99,
+   "price": 44.99,
    "holes": 18,
    "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
+   "book_url": "https://www.golfnow.com/tee-times/facility/17868-legion-memorial-golf-course/search",
    "note": ""
   },
   {
@@ -1884,7 +1774,7 @@
    "course": "Salish Cliffs Golf Club",
    "day": "2026-12-05",
    "time": "12:10",
-   "price": 92.59,
+   "price": 101.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
@@ -1904,7 +1794,7 @@
    "course": "Tolt Golf Club",
    "day": "2026-12-05",
    "time": "12:10",
-   "price": 67.48,
+   "price": 61.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/2434-tolt-golf-club/search",
@@ -1991,16 +1881,6 @@
    "note": ""
   },
   {
-   "course": "Nile Shrine Golf Club",
-   "day": "2026-12-05",
-   "time": "12:18",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/15776-nile-shrine-golf-club/search",
-   "note": ""
-  },
-  {
    "course": "Discovery Bay Golf Club",
    "day": "2026-12-05",
    "time": "12:20",
@@ -2008,16 +1888,6 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Druids Glen Golf Club",
-   "day": "2026-12-05",
-   "time": "12:20",
-   "price": 67.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1252-druids-glen-golf-club/search",
    "note": ""
   },
   {
@@ -2099,16 +1969,6 @@
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/8932-whispering-firs-golf-course/search",
    "note": ""
-  },
-  {
-   "course": "White Horse Golf Club",
-   "day": "2026-12-05",
-   "time": "12:24",
-   "price": 72.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/4753-white-horse-golf-club/search",
-   "note": "cart incl."
   },
   {
    "course": "Foster Golf Links (Airport)",
@@ -2231,26 +2091,6 @@
    "note": ""
   },
   {
-   "course": "White Horse Golf Club",
-   "day": "2026-12-05",
-   "time": "12:33",
-   "price": 72.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/4753-white-horse-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-05",
-   "time": "12:34",
-   "price": 36.5,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
    "course": "Cedarcrest Golf Course",
    "day": "2026-12-05",
    "time": "12:37",
@@ -2284,7 +2124,7 @@
    "course": "Druids Glen Golf Club",
    "day": "2026-12-05",
    "time": "12:40",
-   "price": 67.99,
+   "price": 74.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/1252-druids-glen-golf-club/search",
@@ -2401,16 +2241,6 @@
    "note": ""
   },
   {
-   "course": "The Classic Golf Club",
-   "day": "2026-12-05",
-   "time": "12:45",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/410-the-classic-golf-club/search",
-   "note": ""
-  },
-  {
    "course": "Lakeland Village Golf Course",
    "day": "2026-12-05",
    "time": "12:48",
@@ -2434,7 +2264,7 @@
    "course": "Druids Glen Golf Club",
    "day": "2026-12-05",
    "time": "12:50",
-   "price": 67.99,
+   "price": 74.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/1252-druids-glen-golf-club/search",
@@ -2541,16 +2371,6 @@
    "note": ""
   },
   {
-   "course": "Lynnwood Golf Course",
-   "day": "2026-12-05",
-   "time": "12:52",
-   "price": 55.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17869-lynnwood-golf-course/search",
-   "note": ""
-  },
-  {
    "course": "Walter E. Hall Golf Course",
    "day": "2026-12-05",
    "time": "12:52",
@@ -2561,13 +2381,13 @@
    "note": ""
   },
   {
-   "course": "The Classic Golf Club",
+   "course": "Oakbrook Golf Club",
    "day": "2026-12-05",
    "time": "12:54",
-   "price": 47.99,
+   "price": 51.99,
    "holes": 18,
    "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/410-the-classic-golf-club/search",
+   "book_url": "https://www.golfnow.com/tee-times/facility/10216-oakbrook-golf-club/search",
    "note": ""
   },
   {
@@ -2654,7 +2474,7 @@
    "course": "Salish Cliffs Golf Club",
    "day": "2026-12-05",
    "time": "13:00",
-   "price": 92.59,
+   "price": 101.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
@@ -2674,7 +2494,7 @@
    "course": "Tolt Golf Club",
    "day": "2026-12-05",
    "time": "13:00",
-   "price": 67.48,
+   "price": 61.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/2434-tolt-golf-club/search",
@@ -2688,16 +2508,6 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/8932-whispering-firs-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Oakbrook Golf Club",
-   "day": "2026-12-05",
-   "time": "13:03",
-   "price": 47.59,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10216-oakbrook-golf-club/search",
    "note": ""
   },
   {
@@ -2814,7 +2624,7 @@
    "course": "Salish Cliffs Golf Club",
    "day": "2026-12-05",
    "time": "13:10",
-   "price": 92.59,
+   "price": 101.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
@@ -2834,7 +2644,7 @@
    "course": "Tolt Golf Club",
    "day": "2026-12-05",
    "time": "13:10",
-   "price": 67.48,
+   "price": 61.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/2434-tolt-golf-club/search",
@@ -3031,16 +2841,6 @@
    "note": ""
   },
   {
-   "course": "Riverbend Golf Complex",
-   "day": "2026-12-05",
-   "time": "13:21",
-   "price": 36.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/679-riverbend-golf-complex/search",
-   "note": ""
-  },
-  {
    "course": "The Classic Golf Club",
    "day": "2026-12-05",
    "time": "13:21",
@@ -3201,16 +3001,6 @@
    "note": ""
   },
   {
-   "course": "High Cedars Golf Club",
-   "day": "2026-12-05",
-   "time": "13:30",
-   "price": 88.49,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/598-high-cedars-golf-club/search",
-   "note": ""
-  },
-  {
    "course": "Legion Memorial Golf Course",
    "day": "2026-12-05",
    "time": "13:30",
@@ -3228,16 +3018,6 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/17869-lynnwood-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Oakbrook Golf Club",
-   "day": "2026-12-05",
-   "time": "13:30",
-   "price": 41.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10216-oakbrook-golf-club/search",
    "note": ""
   },
   {
@@ -3681,16 +3461,6 @@
    "note": ""
   },
   {
-   "course": "Tumwater Valley Golf Club",
-   "day": "2026-12-05",
-   "time": "13:50",
-   "price": 33.98,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/5629-tumwater-valley-golf-club/search",
-   "note": "cart incl."
-  },
-  {
    "course": "Lakeland Village Golf Course",
    "day": "2026-12-05",
    "time": "13:51",
@@ -3894,7 +3664,7 @@
    "course": "Salish Cliffs Golf Club",
    "day": "2026-12-05",
    "time": "14:00",
-   "price": 92.59,
+   "price": 101.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
@@ -3911,24 +3681,14 @@
    "note": "cart incl."
   },
   {
-   "course": "Tolt Golf Club",
-   "day": "2026-12-05",
-   "time": "14:00",
-   "price": 67.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2434-tolt-golf-club/search",
-   "note": ""
-  },
-  {
    "course": "Tumwater Valley Golf Club",
    "day": "2026-12-05",
    "time": "14:00",
-   "price": 38.99,
+   "price": 33.98,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/5629-tumwater-valley-golf-club/search",
-   "note": ""
+   "note": "cart incl."
   },
   {
    "course": "Walter E. Hall Golf Course",
@@ -3978,26 +3738,6 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/8932-whispering-firs-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-06",
-   "time": "08:07",
-   "price": 56.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Lynnwood Golf Course",
-   "day": "2026-12-06",
-   "time": "08:07",
-   "price": 46.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17869-lynnwood-golf-course/search",
    "note": ""
   },
   {
@@ -4149,6 +3889,16 @@
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/503-gleneagle-golf-course/search",
    "note": "cart incl."
+  },
+  {
+   "course": "Lynnwood Golf Course",
+   "day": "2026-12-06",
+   "time": "08:30",
+   "price": 46.99,
+   "holes": 18,
+   "source": "golfnow",
+   "book_url": "https://www.golfnow.com/tee-times/facility/17869-lynnwood-golf-course/search",
+   "note": ""
   },
   {
    "course": "Port Ludlow Golf Resort",
@@ -4311,16 +4061,6 @@
    "note": "cart incl."
   },
   {
-   "course": "Riverbend Golf Complex",
-   "day": "2026-12-06",
-   "time": "08:46",
-   "price": 68.29,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/679-riverbend-golf-complex/search",
-   "note": "cart incl."
-  },
-  {
    "course": "Port Ludlow Golf Resort",
    "day": "2026-12-06",
    "time": "08:48",
@@ -4421,16 +4161,6 @@
    "note": ""
   },
   {
-   "course": "Nile Shrine Golf Club",
-   "day": "2026-12-06",
-   "time": "08:59",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/15776-nile-shrine-golf-club/search",
-   "note": ""
-  },
-  {
    "course": "Camas Prairie Golf Course",
    "day": "2026-12-06",
    "time": "09:00",
@@ -4491,16 +4221,6 @@
    "note": ""
   },
   {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-06",
-   "time": "09:06",
-   "price": 41.29,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
    "course": "Port Ludlow Golf Resort",
    "day": "2026-12-06",
    "time": "09:06",
@@ -4529,16 +4249,6 @@
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/4753-white-horse-golf-club/search",
    "note": "cart incl."
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-06",
-   "time": "09:07",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
   },
   {
    "course": "Allenmore Golf Course",
@@ -4821,16 +4531,6 @@
    "note": "cart incl."
   },
   {
-   "course": "Lynnwood Golf Course",
-   "day": "2026-12-06",
-   "time": "09:30",
-   "price": 46.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17869-lynnwood-golf-course/search",
-   "note": ""
-  },
-  {
    "course": "Salish Cliffs Golf Club",
    "day": "2026-12-06",
    "time": "09:30",
@@ -4984,7 +4684,7 @@
    "course": "Eagles Pride Golf Course",
    "day": "2026-12-06",
    "time": "09:42",
-   "price": 44.89,
+   "price": 41.29,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
@@ -5018,16 +4718,6 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/9894-camas-prairie-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "The Classic Golf Club",
-   "day": "2026-12-06",
-   "time": "09:45",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/410-the-classic-golf-club/search",
    "note": ""
   },
   {
@@ -5201,16 +4891,6 @@
    "note": ""
   },
   {
-   "course": "Druids Glen Golf Club",
-   "day": "2026-12-06",
-   "time": "10:00",
-   "price": 67.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1252-druids-glen-golf-club/search",
-   "note": ""
-  },
-  {
    "course": "Gleneagle Golf Course",
    "day": "2026-12-06",
    "time": "10:00",
@@ -5301,16 +4981,6 @@
    "note": ""
   },
   {
-   "course": "The Home Course",
-   "day": "2026-12-06",
-   "time": "10:09",
-   "price": 64,
-   "holes": 18,
-   "source": "foreup",
-   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
-   "note": "walking rate"
-  },
-  {
    "course": "Discovery Bay Golf Club",
    "day": "2026-12-06",
    "time": "10:10",
@@ -5388,16 +5058,6 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/9894-camas-prairie-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-06",
-   "time": "10:15",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
    "note": ""
   },
   {
@@ -5561,16 +5221,6 @@
    "note": ""
   },
   {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-06",
-   "time": "10:30",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
    "course": "Discovery Bay Golf Club",
    "day": "2026-12-06",
    "time": "10:30",
@@ -5658,16 +5308,6 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Lynnwood Golf Course",
-   "day": "2026-12-06",
-   "time": "10:37",
-   "price": 46.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17869-lynnwood-golf-course/search",
    "note": ""
   },
   {
@@ -5938,16 +5578,6 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/17869-lynnwood-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-06",
-   "time": "10:54",
-   "price": 36.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
    "note": ""
   },
   {
@@ -6304,7 +5934,7 @@
    "course": "Druids Glen Golf Club",
    "day": "2026-12-06",
    "time": "11:20",
-   "price": 74.99,
+   "price": 67.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/1252-druids-glen-golf-club/search",
@@ -6361,13 +5991,13 @@
    "note": ""
   },
   {
-   "course": "Tumwater Valley Golf Club",
+   "course": "Nile Shrine Golf Club",
    "day": "2026-12-06",
-   "time": "11:20",
-   "price": 38.99,
+   "time": "11:21",
+   "price": 47.99,
    "holes": 18,
    "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/5629-tumwater-valley-golf-club/search",
+   "book_url": "https://www.golfnow.com/tee-times/facility/15776-nile-shrine-golf-club/search",
    "note": ""
   },
   {
@@ -6471,16 +6101,6 @@
    "note": ""
   },
   {
-   "course": "Auburn Golf Course",
-   "day": "2026-12-06",
-   "time": "11:30",
-   "price": 64.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1636-auburn-golf-course/search",
-   "note": "cart incl."
-  },
-  {
    "course": "Camas Prairie Golf Course",
    "day": "2026-12-06",
    "time": "11:30",
@@ -6514,7 +6134,7 @@
    "course": "Druids Glen Golf Club",
    "day": "2026-12-06",
    "time": "11:30",
-   "price": 74.99,
+   "price": 67.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/1252-druids-glen-golf-club/search",
@@ -6764,7 +6384,7 @@
    "course": "Druids Glen Golf Club",
    "day": "2026-12-06",
    "time": "11:40",
-   "price": 74.99,
+   "price": 67.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/1252-druids-glen-golf-club/search",
@@ -6974,7 +6594,7 @@
    "course": "Druids Glen Golf Club",
    "day": "2026-12-06",
    "time": "11:50",
-   "price": 74.99,
+   "price": 67.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/1252-druids-glen-golf-club/search",
@@ -7044,7 +6664,7 @@
    "course": "Tumwater Valley Golf Club",
    "day": "2026-12-06",
    "time": "11:50",
-   "price": 42.99,
+   "price": 38.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/5629-tumwater-valley-golf-club/search",
@@ -7194,7 +6814,7 @@
    "course": "Druids Glen Golf Club",
    "day": "2026-12-06",
    "time": "12:00",
-   "price": 67.99,
+   "price": 57.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/1252-druids-glen-golf-club/search",
@@ -7394,7 +7014,7 @@
    "course": "Druids Glen Golf Club",
    "day": "2026-12-06",
    "time": "12:10",
-   "price": 67.99,
+   "price": 57.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/1252-druids-glen-golf-club/search",
@@ -7581,16 +7201,6 @@
    "note": ""
   },
   {
-   "course": "Nile Shrine Golf Club",
-   "day": "2026-12-06",
-   "time": "12:18",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/15776-nile-shrine-golf-club/search",
-   "note": ""
-  },
-  {
    "course": "Riverbend Golf Complex",
    "day": "2026-12-06",
    "time": "12:18",
@@ -7624,7 +7234,7 @@
    "course": "Druids Glen Golf Club",
    "day": "2026-12-06",
    "time": "12:20",
-   "price": 67.99,
+   "price": 57.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/1252-druids-glen-golf-club/search",
@@ -7644,7 +7254,7 @@
    "course": "Lake Spanaway Golf Course",
    "day": "2026-12-06",
    "time": "12:20",
-   "price": 49.99,
+   "price": 48.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/16038-lake-spanaway-golf-course/search",
@@ -7981,16 +7591,6 @@
    "note": "cart incl."
   },
   {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-06",
-   "time": "12:34",
-   "price": 36.5,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
    "course": "Oakbrook Golf Club",
    "day": "2026-12-06",
    "time": "12:36",
@@ -8074,7 +7674,7 @@
    "course": "Druids Glen Golf Club",
    "day": "2026-12-06",
    "time": "12:40",
-   "price": 67.99,
+   "price": 57.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/1252-druids-glen-golf-club/search",
@@ -8264,7 +7864,7 @@
    "course": "Druids Glen Golf Club",
    "day": "2026-12-06",
    "time": "12:50",
-   "price": 67.99,
+   "price": 57.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/1252-druids-glen-golf-club/search",
@@ -8401,16 +8001,6 @@
    "note": ""
   },
   {
-   "course": "Legion Memorial Golf Course",
-   "day": "2026-12-06",
-   "time": "12:52",
-   "price": 51.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17868-legion-memorial-golf-course/search",
-   "note": ""
-  },
-  {
    "course": "Lynnwood Golf Course",
    "day": "2026-12-06",
    "time": "12:52",
@@ -8544,21 +8134,11 @@
    "course": "Lake Spanaway Golf Course",
    "day": "2026-12-06",
    "time": "13:00",
-   "price": 28.99,
+   "price": 29.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/16038-lake-spanaway-golf-course/search",
    "note": ""
-  },
-  {
-   "course": "Legion Memorial Golf Course",
-   "day": "2026-12-06",
-   "time": "13:00",
-   "price": 41.49,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17868-legion-memorial-golf-course/search",
-   "note": "cart incl."
   },
   {
    "course": "Port Ludlow Golf Resort",
@@ -8578,16 +8158,6 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Sunland Golf Club",
-   "day": "2026-12-06",
-   "time": "13:00",
-   "price": 72.49,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/7062-sunland-golf-club/search",
    "note": "cart incl."
   },
   {
@@ -8698,16 +8268,6 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/2748-twin-rivers-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Legion Memorial Golf Course",
-   "day": "2026-12-06",
-   "time": "13:07",
-   "price": 44.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17868-legion-memorial-golf-course/search",
    "note": ""
   },
   {
@@ -8921,16 +8481,6 @@
    "note": "cart incl."
   },
   {
-   "course": "Legion Memorial Golf Course",
-   "day": "2026-12-06",
-   "time": "13:15",
-   "price": 44.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17868-legion-memorial-golf-course/search",
-   "note": ""
-  },
-  {
    "course": "Lynnwood Golf Course",
    "day": "2026-12-06",
    "time": "13:15",
@@ -9044,7 +8594,7 @@
    "course": "Lake Spanaway Golf Course",
    "day": "2026-12-06",
    "time": "13:20",
-   "price": 28.99,
+   "price": 29.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/16038-lake-spanaway-golf-course/search",
@@ -9118,16 +8668,6 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Legion Memorial Golf Course",
-   "day": "2026-12-06",
-   "time": "13:22",
-   "price": 44.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17868-legion-memorial-golf-course/search",
    "note": ""
   },
   {
@@ -9274,20 +8814,10 @@
    "course": "Lake Spanaway Golf Course",
    "day": "2026-12-06",
    "time": "13:30",
-   "price": 28.99,
+   "price": 29.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/16038-lake-spanaway-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Legion Memorial Golf Course",
-   "day": "2026-12-06",
-   "time": "13:30",
-   "price": 44.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17868-legion-memorial-golf-course/search",
    "note": ""
   },
   {
@@ -9451,16 +8981,6 @@
    "note": ""
   },
   {
-   "course": "Legion Memorial Golf Course",
-   "day": "2026-12-06",
-   "time": "13:37",
-   "price": 44.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17868-legion-memorial-golf-course/search",
-   "note": ""
-  },
-  {
    "course": "Lynnwood Golf Course",
    "day": "2026-12-06",
    "time": "13:37",
@@ -9641,16 +9161,6 @@
    "note": ""
   },
   {
-   "course": "Legion Memorial Golf Course",
-   "day": "2026-12-06",
-   "time": "13:45",
-   "price": 44.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17868-legion-memorial-golf-course/search",
-   "note": ""
-  },
-  {
    "course": "Lynnwood Golf Course",
    "day": "2026-12-06",
    "time": "13:45",
@@ -9774,7 +9284,7 @@
    "course": "Lake Spanaway Golf Course",
    "day": "2026-12-06",
    "time": "13:50",
-   "price": 28.99,
+   "price": 29.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/16038-lake-spanaway-golf-course/search",
@@ -9838,16 +9348,6 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Legion Memorial Golf Course",
-   "day": "2026-12-06",
-   "time": "13:52",
-   "price": 44.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17868-legion-memorial-golf-course/search",
    "note": ""
   },
   {
@@ -10004,7 +9504,7 @@
    "course": "Lake Spanaway Golf Course",
    "day": "2026-12-06",
    "time": "14:00",
-   "price": 29.99,
+   "price": 30.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/16038-lake-spanaway-golf-course/search",
@@ -10019,16 +9519,6 @@
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/4024-lakeland-village-golf-course/search",
    "note": "cart incl."
-  },
-  {
-   "course": "Legion Memorial Golf Course",
-   "day": "2026-12-06",
-   "time": "14:00",
-   "price": 36.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17868-legion-memorial-golf-course/search",
-   "note": ""
   },
   {
    "course": "Salish Cliffs Golf Club",
@@ -10081,1586 +9571,6 @@
    "note": ""
   },
   {
-   "course": "Camas Prairie Golf Course",
-   "day": "2026-12-12",
-   "time": "08:00",
-   "price": 40.79,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9894-camas-prairie-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "08:00",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "08:00",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "08:02",
-   "price": 49.19,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "08:03",
-   "price": 42.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "08:07",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "08:10",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "08:10",
-   "price": 49.19,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "08:12",
-   "price": 42.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Camas Prairie Golf Course",
-   "day": "2026-12-12",
-   "time": "08:15",
-   "price": 40.79,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9894-camas-prairie-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "08:15",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "08:18",
-   "price": 49.19,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "08:20",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "08:21",
-   "price": 44.89,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "08:22",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "08:26",
-   "price": 49.19,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Camas Prairie Golf Course",
-   "day": "2026-12-12",
-   "time": "08:30",
-   "price": 40.79,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9894-camas-prairie-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "08:30",
-   "price": 47.98,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "08:30",
-   "price": 44.89,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "08:34",
-   "price": 49.19,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "08:39",
-   "price": 44.89,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "08:40",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "08:42",
-   "price": 49.19,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Camas Prairie Golf Course",
-   "day": "2026-12-12",
-   "time": "08:45",
-   "price": 40.79,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9894-camas-prairie-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "08:45",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "08:48",
-   "price": 44.89,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "08:50",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "08:50",
-   "price": 49.19,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "08:52",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "08:57",
-   "price": 44.89,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "08:58",
-   "price": 49.19,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Camas Prairie Golf Course",
-   "day": "2026-12-12",
-   "time": "09:00",
-   "price": 40.79,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9894-camas-prairie-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "09:00",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "09:00",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "09:06",
-   "price": 42.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "09:06",
-   "price": 49.19,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "09:07",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "09:10",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "09:10",
-   "price": 93.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "09:14",
-   "price": 49.19,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Camas Prairie Golf Course",
-   "day": "2026-12-12",
-   "time": "09:15",
-   "price": 40.79,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9894-camas-prairie-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "09:15",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "09:15",
-   "price": 42.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "09:20",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "09:20",
-   "price": 93.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "09:22",
-   "price": 49.19,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "09:24",
-   "price": 44.89,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Camas Prairie Golf Course",
-   "day": "2026-12-12",
-   "time": "09:30",
-   "price": 40.79,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9894-camas-prairie-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "09:30",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "09:30",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "09:30",
-   "price": 101.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "09:33",
-   "price": 42.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "09:37",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "09:38",
-   "price": 49.19,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "09:40",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "09:40",
-   "price": 101.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "09:42",
-   "price": 44.89,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Camas Prairie Golf Course",
-   "day": "2026-12-12",
-   "time": "09:45",
-   "price": 40.79,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9894-camas-prairie-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "09:45",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "09:46",
-   "price": 49.19,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "09:50",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "09:50",
-   "price": 101.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "09:51",
-   "price": 44.89,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "09:54",
-   "price": 49.19,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Camas Prairie Golf Course",
-   "day": "2026-12-12",
-   "time": "10:00",
-   "price": 40.79,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9894-camas-prairie-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "10:00",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "10:00",
-   "price": 42.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "10:02",
-   "price": 49.19,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "10:07",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "10:10",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "10:10",
-   "price": 49.19,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Camas Prairie Golf Course",
-   "day": "2026-12-12",
-   "time": "10:15",
-   "price": 40.79,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9894-camas-prairie-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "10:18",
-   "price": 42.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "10:18",
-   "price": 49.19,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "10:20",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "10:20",
-   "price": 93.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "10:22",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "10:26",
-   "price": 49.19,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "10:27",
-   "price": 42.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Camas Prairie Golf Course",
-   "day": "2026-12-12",
-   "time": "10:30",
-   "price": 40.79,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9894-camas-prairie-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "10:30",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "10:30",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "10:30",
-   "price": 93.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "10:34",
-   "price": 49.19,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "10:36",
-   "price": 44.89,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "10:37",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "10:40",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "10:40",
-   "price": 101.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "10:42",
-   "price": 49.19,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Camas Prairie Golf Course",
-   "day": "2026-12-12",
-   "time": "10:45",
-   "price": 40.79,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9894-camas-prairie-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "10:45",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "10:45",
-   "price": 44.89,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "10:50",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "10:50",
-   "price": 101.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "10:52",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "10:54",
-   "price": 44.89,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "10:58",
-   "price": 49.19,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Camas Prairie Golf Course",
-   "day": "2026-12-12",
-   "time": "11:00",
-   "price": 40.79,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9894-camas-prairie-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "11:00",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "11:00",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "11:00",
-   "price": 93.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "11:03",
-   "price": 42.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "11:06",
-   "price": 49.19,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "11:07",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "11:10",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "11:10",
-   "price": 93.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "11:12",
-   "price": 42.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "11:14",
-   "price": 49.19,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Camas Prairie Golf Course",
-   "day": "2026-12-12",
-   "time": "11:15",
-   "price": 40.79,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9894-camas-prairie-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "11:20",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "11:20",
-   "price": 93.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "11:21",
-   "price": 42.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "11:22",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "11:22",
-   "price": 36.5,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Camas Prairie Golf Course",
-   "day": "2026-12-12",
-   "time": "11:30",
-   "price": 40.79,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9894-camas-prairie-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "11:30",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "11:30",
-   "price": 47.98,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "11:30",
-   "price": 44.89,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "11:30",
-   "price": 36.5,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "11:30",
-   "price": 93.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "11:37",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "11:38",
-   "price": 36.5,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "11:39",
-   "price": 44.89,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "11:40",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "11:40",
-   "price": 101.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Camas Prairie Golf Course",
-   "day": "2026-12-12",
-   "time": "11:45",
-   "price": 40.79,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9894-camas-prairie-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "11:45",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "11:46",
-   "price": 36.5,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "11:48",
-   "price": 44.89,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "11:50",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "11:50",
-   "price": 101.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "11:52",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "11:54",
-   "price": 36.5,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "11:57",
-   "price": 44.89,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Camas Prairie Golf Course",
-   "day": "2026-12-12",
-   "time": "12:00",
-   "price": 40.79,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9894-camas-prairie-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "12:00",
-   "price": 33.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "12:00",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "12:00",
-   "price": 93.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "12:02",
-   "price": 36.5,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "12:06",
-   "price": 42.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "12:07",
-   "price": 33.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "12:10",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "12:10",
-   "price": 36.5,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "12:10",
-   "price": 93.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Camas Prairie Golf Course",
-   "day": "2026-12-12",
-   "time": "12:15",
-   "price": 40.79,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9894-camas-prairie-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "12:15",
-   "price": 33.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "12:15",
-   "price": 42.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "12:18",
-   "price": 36.5,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "12:20",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "12:20",
-   "price": 101.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "12:22",
-   "price": 33.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "12:24",
-   "price": 44.89,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "12:26",
-   "price": 36.5,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Camas Prairie Golf Course",
-   "day": "2026-12-12",
-   "time": "12:30",
-   "price": 40.79,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9894-camas-prairie-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "12:30",
-   "price": 33.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "12:30",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "12:30",
-   "price": 101.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "12:33",
-   "price": 44.89,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
    "course": "The Home Course",
    "day": "2026-12-12",
    "time": "12:33",
@@ -11671,66 +9581,6 @@
    "note": "walking rate"
   },
   {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "12:34",
-   "price": 36.5,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "12:37",
-   "price": 33.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "12:40",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "12:40",
-   "price": 101.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "12:42",
-   "price": 44.89,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "12:42",
-   "price": 36.5,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
    "course": "The Home Course",
    "day": "2026-12-12",
    "time": "12:42",
@@ -11739,66 +9589,6 @@
    "source": "foreup",
    "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
    "note": "walking rate"
-  },
-  {
-   "course": "Camas Prairie Golf Course",
-   "day": "2026-12-12",
-   "time": "12:45",
-   "price": 40.79,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9894-camas-prairie-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "12:45",
-   "price": 33.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "12:50",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "12:50",
-   "price": 36.5,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "12:50",
-   "price": 101.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "12:51",
-   "price": 44.89,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
   },
   {
    "course": "The Home Course",
@@ -11811,76 +9601,6 @@
    "note": "walking rate"
   },
   {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "12:52",
-   "price": 33.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "12:58",
-   "price": 36.5,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Camas Prairie Golf Course",
-   "day": "2026-12-12",
-   "time": "13:00",
-   "price": 40.79,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9894-camas-prairie-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "13:00",
-   "price": 33.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "13:00",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "13:00",
-   "price": 42.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "13:00",
-   "price": 93.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
    "course": "The Home Course",
    "day": "2026-12-12",
    "time": "13:00",
@@ -11889,36 +9609,6 @@
    "source": "foreup",
    "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
    "note": "walking rate"
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "13:06",
-   "price": 36.5,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "13:07",
-   "price": 33.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "13:09",
-   "price": 34.89,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
   },
   {
    "course": "The Home Course",
@@ -11931,66 +9621,6 @@
    "note": "walking rate"
   },
   {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "13:10",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "13:10",
-   "price": 93.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "13:14",
-   "price": 36.5,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Camas Prairie Golf Course",
-   "day": "2026-12-12",
-   "time": "13:15",
-   "price": 40.79,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9894-camas-prairie-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "13:15",
-   "price": 33.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "13:18",
-   "price": 34.89,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
    "course": "The Home Course",
    "day": "2026-12-12",
    "time": "13:18",
@@ -11999,56 +9629,6 @@
    "source": "foreup",
    "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
    "note": "walking rate"
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "13:20",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "13:20",
-   "price": 101.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "13:22",
-   "price": 33.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "13:22",
-   "price": 36.5,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "13:27",
-   "price": 34.89,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
   },
   {
    "course": "The Home Course",
@@ -12061,66 +9641,6 @@
    "note": "walking rate"
   },
   {
-   "course": "Camas Prairie Golf Course",
-   "day": "2026-12-12",
-   "time": "13:30",
-   "price": 40.79,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9894-camas-prairie-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "13:30",
-   "price": 33.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "13:30",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "13:30",
-   "price": 36.5,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "13:30",
-   "price": 101.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "13:36",
-   "price": 34.89,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
    "course": "The Home Course",
    "day": "2026-12-12",
    "time": "13:36",
@@ -12131,76 +9651,6 @@
    "note": "walking rate"
   },
   {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "13:37",
-   "price": 33.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "13:38",
-   "price": 36.5,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "13:40",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "13:40",
-   "price": 101.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Camas Prairie Golf Course",
-   "day": "2026-12-12",
-   "time": "13:45",
-   "price": 40.79,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9894-camas-prairie-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "13:45",
-   "price": 33.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "13:45",
-   "price": 34.89,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
    "course": "The Home Course",
    "day": "2026-12-12",
    "time": "13:45",
@@ -12211,66 +9661,6 @@
    "note": "walking rate"
   },
   {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "13:46",
-   "price": 36.5,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "13:50",
-   "price": 52.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "13:50",
-   "price": 101.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "13:52",
-   "price": 33.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Eagles Pride Golf Course",
-   "day": "2026-12-12",
-   "time": "13:54",
-   "price": 34.89,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/10632-eagles-pride-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "13:54",
-   "price": 36.5,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
    "course": "The Home Course",
    "day": "2026-12-12",
    "time": "13:54",
@@ -12279,46 +9669,6 @@
    "source": "foreup",
    "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
    "note": "walking rate"
-  },
-  {
-   "course": "Camas Prairie Golf Course",
-   "day": "2026-12-12",
-   "time": "14:00",
-   "price": 40.79,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9894-camas-prairie-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "14:00",
-   "price": 33.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Discovery Bay Golf Club",
-   "day": "2026-12-12",
-   "time": "14:00",
-   "price": 40.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Salish Cliffs Golf Club",
-   "day": "2026-12-12",
-   "time": "14:00",
-   "price": 93.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/9331-salish-cliffs-golf-club/search",
-   "note": "cart incl."
   },
   {
    "course": "The Home Course",
