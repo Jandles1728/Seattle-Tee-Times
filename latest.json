@@ -1,10 +1,11 @@
 {
- "updated": "2026-12-08T11:45:04.762170-08:00",
+ "updated": "2026-12-08T20:42:10.578978-08:00",
  "errors": [
   "GolfNow Oakbrook Golf Club 2026-12-13: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Salish Cliffs Golf Club 2026-12-19: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Discovery Bay Golf Club 2026-12-19: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Cedarcrest Golf Course 2026-12-19: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
+  "GolfNow Camas Prairie Golf Course 2026-12-19: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Foster Golf Links (Airport) 2026-12-19: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow White Horse Golf Club 2026-12-19: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Druids Glen Golf Club 2026-12-19: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
@@ -13,11 +14,11 @@
   "GolfNow Gleneagle Golf Course 2026-12-19: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Port Ludlow Golf Resort 2026-12-19: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Lynnwood Golf Course 2026-12-19: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
-  "GolfNow Legion Memorial Golf Course 2026-12-19: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Auburn Golf Course 2026-12-19: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Walter E. Hall Golf Course 2026-12-19: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow High Cedars Golf Club 2026-12-19: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Village Greens Golf Course 2026-12-19: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
+  "GolfNow Legion Memorial Golf Course 2026-12-19: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Allenmore Golf Course 2026-12-19: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow Salish Cliffs Golf Club 2026-12-20: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
   "GolfNow High Cedars Golf Club 2026-12-20: 429 Client Error: Too Many Requests for url: https://www.golfnow.com/api/tee-times/tee-time-search-results",
@@ -172,16 +173,6 @@
    "note": ""
   },
   {
-   "course": "Allenmore Golf Course",
-   "day": "2026-12-12",
-   "time": "08:24",
-   "price": 45.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/7063-allenmore-golf-course/search",
-   "note": ""
-  },
-  {
    "course": "Camas Prairie Golf Course",
    "day": "2026-12-12",
    "time": "08:30",
@@ -199,16 +190,6 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Lynnwood Golf Course",
-   "day": "2026-12-12",
-   "time": "08:30",
-   "price": 46.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17869-lynnwood-golf-course/search",
    "note": ""
   },
   {
@@ -240,16 +221,6 @@
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/4024-lakeland-village-golf-course/search",
    "note": "cart incl."
-  },
-  {
-   "course": "Lynnwood Golf Course",
-   "day": "2026-12-12",
-   "time": "08:37",
-   "price": 46.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17869-lynnwood-golf-course/search",
-   "note": ""
   },
   {
    "course": "Eagles Pride Golf Course",
@@ -392,16 +363,6 @@
    "note": ""
   },
   {
-   "course": "The Classic Golf Club",
-   "day": "2026-12-12",
-   "time": "08:51",
-   "price": 43.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/410-the-classic-golf-club/search",
-   "note": ""
-  },
-  {
    "course": "Lynnwood Golf Course",
    "day": "2026-12-12",
    "time": "08:52",
@@ -429,16 +390,6 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/3441-port-ludlow-golf-resort/search",
-   "note": ""
-  },
-  {
-   "course": "Allenmore Golf Course",
-   "day": "2026-12-12",
-   "time": "09:00",
-   "price": 45.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/7063-allenmore-golf-course/search",
    "note": ""
   },
   {
@@ -512,16 +463,6 @@
    "note": "cart incl."
   },
   {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "09:07",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
    "course": "Lynnwood Golf Course",
    "day": "2026-12-12",
    "time": "09:07",
@@ -532,16 +473,6 @@
    "note": ""
   },
   {
-   "course": "Allenmore Golf Course",
-   "day": "2026-12-12",
-   "time": "09:09",
-   "price": 45.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/7063-allenmore-golf-course/search",
-   "note": ""
-  },
-  {
    "course": "Discovery Bay Golf Club",
    "day": "2026-12-12",
    "time": "09:10",
@@ -549,16 +480,6 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Druids Glen Golf Club",
-   "day": "2026-12-12",
-   "time": "09:10",
-   "price": 74.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1252-druids-glen-golf-club/search",
    "note": ""
   },
   {
@@ -652,16 +573,6 @@
    "note": ""
   },
   {
-   "course": "Walter E. Hall Golf Course",
-   "day": "2026-12-12",
-   "time": "09:15",
-   "price": 40.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17870-walter-e-hall-golf-course/search",
-   "note": ""
-  },
-  {
    "course": "White Horse Golf Club",
    "day": "2026-12-12",
    "time": "09:15",
@@ -679,16 +590,6 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/7063-allenmore-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "The Classic Golf Club",
-   "day": "2026-12-12",
-   "time": "09:18",
-   "price": 43.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/410-the-classic-golf-club/search",
    "note": ""
   },
   {
@@ -772,16 +673,6 @@
    "note": ""
   },
   {
-   "course": "Walter E. Hall Golf Course",
-   "day": "2026-12-12",
-   "time": "09:22",
-   "price": 40.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17870-walter-e-hall-golf-course/search",
-   "note": ""
-  },
-  {
    "course": "Port Ludlow Golf Resort",
    "day": "2026-12-12",
    "time": "09:24",
@@ -842,16 +733,6 @@
    "note": ""
   },
   {
-   "course": "Druids Glen Golf Club",
-   "day": "2026-12-12",
-   "time": "09:30",
-   "price": 74.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1252-druids-glen-golf-club/search",
-   "note": ""
-  },
-  {
    "course": "Lakeland Village Golf Course",
    "day": "2026-12-12",
    "time": "09:30",
@@ -892,16 +773,6 @@
    "note": ""
   },
   {
-   "course": "White Horse Golf Club",
-   "day": "2026-12-12",
-   "time": "09:33",
-   "price": 72.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/4753-white-horse-golf-club/search",
-   "note": "cart incl."
-  },
-  {
    "course": "Allenmore Golf Course",
    "day": "2026-12-12",
    "time": "09:36",
@@ -932,16 +803,6 @@
    "note": ""
   },
   {
-   "course": "Walter E. Hall Golf Course",
-   "day": "2026-12-12",
-   "time": "09:37",
-   "price": 40.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17870-walter-e-hall-golf-course/search",
-   "note": ""
-  },
-  {
    "course": "Lakeland Village Golf Course",
    "day": "2026-12-12",
    "time": "09:39",
@@ -965,7 +826,7 @@
    "course": "Druids Glen Golf Club",
    "day": "2026-12-12",
    "time": "09:40",
-   "price": 74.99,
+   "price": 80.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/1252-druids-glen-golf-club/search",
@@ -1065,7 +926,7 @@
    "course": "The Classic Golf Club",
    "day": "2026-12-12",
    "time": "09:45",
-   "price": 47.99,
+   "price": 43.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/410-the-classic-golf-club/search",
@@ -1115,7 +976,7 @@
    "course": "Druids Glen Golf Club",
    "day": "2026-12-12",
    "time": "09:50",
-   "price": 74.99,
+   "price": 80.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/1252-druids-glen-golf-club/search",
@@ -1169,16 +1030,6 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/3441-port-ludlow-golf-resort/search",
-   "note": ""
-  },
-  {
-   "course": "Walter E. Hall Golf Course",
-   "day": "2026-12-12",
-   "time": "09:52",
-   "price": 40.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17870-walter-e-hall-golf-course/search",
    "note": ""
   },
   {
@@ -1412,6 +1263,16 @@
    "note": "cart incl."
   },
   {
+   "course": "Walter E. Hall Golf Course",
+   "day": "2026-12-12",
+   "time": "10:15",
+   "price": 40.99,
+   "holes": 18,
+   "source": "golfnow",
+   "book_url": "https://www.golfnow.com/tee-times/facility/17870-walter-e-hall-golf-course/search",
+   "note": ""
+  },
+  {
    "course": "Eagles Pride Golf Course",
    "day": "2026-12-12",
    "time": "10:18",
@@ -1462,16 +1323,6 @@
    "note": ""
   },
   {
-   "course": "High Cedars Golf Club",
-   "day": "2026-12-12",
-   "time": "10:20",
-   "price": 88.49,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/598-high-cedars-golf-club/search",
-   "note": ""
-  },
-  {
    "course": "Salish Cliffs Golf Club",
    "day": "2026-12-12",
    "time": "10:20",
@@ -1519,16 +1370,6 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Walter E. Hall Golf Course",
-   "day": "2026-12-12",
-   "time": "10:22",
-   "price": 40.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17870-walter-e-hall-golf-course/search",
    "note": ""
   },
   {
@@ -1702,16 +1543,6 @@
    "note": ""
   },
   {
-   "course": "High Cedars Golf Club",
-   "day": "2026-12-12",
-   "time": "10:40",
-   "price": 88.49,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/598-high-cedars-golf-club/search",
-   "note": ""
-  },
-  {
    "course": "Salish Cliffs Golf Club",
    "day": "2026-12-12",
    "time": "10:40",
@@ -1882,16 +1713,6 @@
    "note": "cart incl."
   },
   {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "10:52",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
    "course": "Walter E. Hall Golf Course",
    "day": "2026-12-12",
    "time": "10:52",
@@ -2032,16 +1853,6 @@
    "note": ""
   },
   {
-   "course": "Cedarcrest Golf Course",
-   "day": "2026-12-12",
-   "time": "11:07",
-   "price": 47.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
-   "note": ""
-  },
-  {
    "course": "Lakeland Village Golf Course",
    "day": "2026-12-12",
    "time": "11:09",
@@ -2060,16 +1871,6 @@
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/1203-discovery-bay-golf-club/search",
    "note": ""
-  },
-  {
-   "course": "Druids Glen Golf Club",
-   "day": "2026-12-12",
-   "time": "11:10",
-   "price": 112.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/1252-druids-glen-golf-club/search",
-   "note": "cart incl."
   },
   {
    "course": "High Cedars Golf Club",
@@ -2109,6 +1910,16 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/2434-tolt-golf-club/search",
+   "note": ""
+  },
+  {
+   "course": "Tumwater Valley Golf Club",
+   "day": "2026-12-12",
+   "time": "11:10",
+   "price": 42.99,
+   "holes": 18,
+   "source": "golfnow",
+   "book_url": "https://www.golfnow.com/tee-times/facility/5629-tumwater-valley-golf-club/search",
    "note": ""
   },
   {
@@ -2162,6 +1973,16 @@
    "note": ""
   },
   {
+   "course": "Walter E. Hall Golf Course",
+   "day": "2026-12-12",
+   "time": "11:15",
+   "price": 40.99,
+   "holes": 18,
+   "source": "golfnow",
+   "book_url": "https://www.golfnow.com/tee-times/facility/17870-walter-e-hall-golf-course/search",
+   "note": ""
+  },
+  {
    "course": "Lakeland Village Golf Course",
    "day": "2026-12-12",
    "time": "11:18",
@@ -2185,7 +2006,7 @@
    "course": "Druids Glen Golf Club",
    "day": "2026-12-12",
    "time": "11:20",
-   "price": 67.99,
+   "price": 74.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/1252-druids-glen-golf-club/search",
@@ -2272,16 +2093,6 @@
    "note": ""
   },
   {
-   "course": "Foster Golf Links (Airport)",
-   "day": "2026-12-12",
-   "time": "11:22",
-   "price": 36.5,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
-   "note": ""
-  },
-  {
    "course": "Lynnwood Golf Course",
    "day": "2026-12-12",
    "time": "11:22",
@@ -2289,6 +2100,16 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/17869-lynnwood-golf-course/search",
+   "note": ""
+  },
+  {
+   "course": "Walter E. Hall Golf Course",
+   "day": "2026-12-12",
+   "time": "11:22",
+   "price": 40.99,
+   "holes": 18,
+   "source": "golfnow",
+   "book_url": "https://www.golfnow.com/tee-times/facility/17870-walter-e-hall-golf-course/search",
    "note": ""
   },
   {
@@ -2365,7 +2186,7 @@
    "course": "Druids Glen Golf Club",
    "day": "2026-12-12",
    "time": "11:30",
-   "price": 67.99,
+   "price": 74.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/1252-druids-glen-golf-club/search",
@@ -2409,6 +2230,16 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/17869-lynnwood-golf-course/search",
+   "note": ""
+  },
+  {
+   "course": "Port Ludlow Golf Resort",
+   "day": "2026-12-12",
+   "time": "11:30",
+   "price": 72.99,
+   "holes": 18,
+   "source": "golfnow",
+   "book_url": "https://www.golfnow.com/tee-times/facility/3441-port-ludlow-golf-resort/search",
    "note": ""
   },
   {
@@ -2502,16 +2333,6 @@
    "note": ""
   },
   {
-   "course": "Legion Memorial Golf Course",
-   "day": "2026-12-12",
-   "time": "11:37",
-   "price": 44.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17868-legion-memorial-golf-course/search",
-   "note": ""
-  },
-  {
    "course": "Lynnwood Golf Course",
    "day": "2026-12-12",
    "time": "11:37",
@@ -2585,7 +2406,7 @@
    "course": "Druids Glen Golf Club",
    "day": "2026-12-12",
    "time": "11:40",
-   "price": 67.99,
+   "price": 74.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/1252-druids-glen-golf-club/search",
@@ -2765,7 +2586,7 @@
    "course": "Druids Glen Golf Club",
    "day": "2026-12-12",
    "time": "11:50",
-   "price": 67.99,
+   "price": 74.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/1252-druids-glen-golf-club/search",
@@ -2780,16 +2601,6 @@
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/598-high-cedars-golf-club/search",
    "note": ""
-  },
-  {
-   "course": "Lake Spanaway Golf Course",
-   "day": "2026-12-12",
-   "time": "11:50",
-   "price": 59.48,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/16038-lake-spanaway-golf-course/search",
-   "note": "cart incl."
   },
   {
    "course": "Nile Shrine Golf Club",
@@ -2912,16 +2723,6 @@
    "note": ""
   },
   {
-   "course": "Port Ludlow Golf Resort",
-   "day": "2026-12-12",
-   "time": "11:57",
-   "price": 72.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/3441-port-ludlow-golf-resort/search",
-   "note": ""
-  },
-  {
    "course": "Whispering Firs Golf Course",
    "day": "2026-12-12",
    "time": "11:57",
@@ -2989,16 +2790,6 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/598-high-cedars-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Legion Memorial Golf Course",
-   "day": "2026-12-12",
-   "time": "12:00",
-   "price": 44.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17868-legion-memorial-golf-course/search",
    "note": ""
   },
   {
@@ -3319,6 +3110,16 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/2525-foster-golf-links-airport/search",
+   "note": ""
+  },
+  {
+   "course": "Nile Shrine Golf Club",
+   "day": "2026-12-12",
+   "time": "12:18",
+   "price": 47.99,
+   "holes": 18,
+   "source": "golfnow",
+   "book_url": "https://www.golfnow.com/tee-times/facility/15776-nile-shrine-golf-club/search",
    "note": ""
   },
   {
@@ -4172,16 +3973,6 @@
    "note": ""
   },
   {
-   "course": "High Cedars Golf Club",
-   "day": "2026-12-12",
-   "time": "13:00",
-   "price": 88.49,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/598-high-cedars-golf-club/search",
-   "note": ""
-  },
-  {
    "course": "Lake Spanaway Golf Course",
    "day": "2026-12-12",
    "time": "13:00",
@@ -4189,16 +3980,6 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/16038-lake-spanaway-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Legion Memorial Golf Course",
-   "day": "2026-12-12",
-   "time": "13:00",
-   "price": 44.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17868-legion-memorial-golf-course/search",
    "note": ""
   },
   {
@@ -4330,16 +4111,6 @@
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/3329-cedarcrest-golf-course/search",
    "note": ""
-  },
-  {
-   "course": "Legion Memorial Golf Course",
-   "day": "2026-12-12",
-   "time": "13:07",
-   "price": 46.49,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17868-legion-memorial-golf-course/search",
-   "note": "cart incl."
   },
   {
    "course": "Lynnwood Golf Course",
@@ -4515,11 +4286,11 @@
    "course": "Legion Memorial Golf Course",
    "day": "2026-12-12",
    "time": "13:15",
-   "price": 44.99,
+   "price": 46.49,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/17868-legion-memorial-golf-course/search",
-   "note": ""
+   "note": "cart incl."
   },
   {
    "course": "Twin Rivers Golf Course",
@@ -5980,16 +5751,6 @@
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/503-gleneagle-golf-course/search",
    "note": "cart incl."
-  },
-  {
-   "course": "Lynnwood Golf Course",
-   "day": "2026-12-13",
-   "time": "08:30",
-   "price": 46.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17869-lynnwood-golf-course/search",
-   "note": ""
   },
   {
    "course": "Port Ludlow Golf Resort",
@@ -7712,16 +7473,6 @@
    "note": ""
   },
   {
-   "course": "Walter E. Hall Golf Course",
-   "day": "2026-12-13",
-   "time": "10:07",
-   "price": 40.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17870-walter-e-hall-golf-course/search",
-   "note": ""
-  },
-  {
    "course": "Eagles Pride Golf Course",
    "day": "2026-12-13",
    "time": "10:09",
@@ -7815,7 +7566,7 @@
    "course": "Lake Spanaway Golf Course",
    "day": "2026-12-13",
    "time": "10:10",
-   "price": 50.99,
+   "price": 49.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/16038-lake-spanaway-golf-course/search",
@@ -7900,6 +7651,16 @@
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/4024-lakeland-village-golf-course/search",
    "note": "cart incl."
+  },
+  {
+   "course": "Nile Shrine Golf Club",
+   "day": "2026-12-13",
+   "time": "10:15",
+   "price": 47.99,
+   "holes": 18,
+   "source": "golfnow",
+   "book_url": "https://www.golfnow.com/tee-times/facility/15776-nile-shrine-golf-club/search",
+   "note": ""
   },
   {
    "course": "Walter E. Hall Golf Course",
@@ -8015,7 +7776,7 @@
    "course": "Lake Spanaway Golf Course",
    "day": "2026-12-13",
    "time": "10:20",
-   "price": 50.99,
+   "price": 49.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/16038-lake-spanaway-golf-course/search",
@@ -8462,16 +8223,6 @@
    "note": "cart incl."
   },
   {
-   "course": "High Cedars Golf Club",
-   "day": "2026-12-13",
-   "time": "10:40",
-   "price": 88.49,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/598-high-cedars-golf-club/search",
-   "note": ""
-  },
-  {
    "course": "Salish Cliffs Golf Club",
    "day": "2026-12-13",
    "time": "10:40",
@@ -8715,7 +8466,7 @@
    "course": "Lake Spanaway Golf Course",
    "day": "2026-12-13",
    "time": "10:50",
-   "price": 50.99,
+   "price": 49.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/16038-lake-spanaway-golf-course/search",
@@ -9185,7 +8936,7 @@
    "course": "Lake Spanaway Golf Course",
    "day": "2026-12-13",
    "time": "11:10",
-   "price": 53.99,
+   "price": 52.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/16038-lake-spanaway-golf-course/search",
@@ -9655,7 +9406,7 @@
    "course": "Lake Spanaway Golf Course",
    "day": "2026-12-13",
    "time": "11:30",
-   "price": 53.99,
+   "price": 52.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/16038-lake-spanaway-golf-course/search",
@@ -10145,7 +9896,7 @@
    "course": "Lake Spanaway Golf Course",
    "day": "2026-12-13",
    "time": "11:50",
-   "price": 53.99,
+   "price": 52.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/16038-lake-spanaway-golf-course/search",
@@ -10815,7 +10566,7 @@
    "course": "Lake Spanaway Golf Course",
    "day": "2026-12-13",
    "time": "12:20",
-   "price": 53.99,
+   "price": 54.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/16038-lake-spanaway-golf-course/search",
@@ -10882,6 +10633,16 @@
    "note": ""
   },
   {
+   "course": "Legion Memorial Golf Course",
+   "day": "2026-12-13",
+   "time": "12:22",
+   "price": 44.99,
+   "holes": 18,
+   "source": "golfnow",
+   "book_url": "https://www.golfnow.com/tee-times/facility/17868-legion-memorial-golf-course/search",
+   "note": ""
+  },
+  {
    "course": "Lynnwood Golf Course",
    "day": "2026-12-13",
    "time": "12:22",
@@ -10920,16 +10681,6 @@
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/3441-port-ludlow-golf-resort/search",
    "note": ""
-  },
-  {
-   "course": "The Home Course",
-   "day": "2026-12-13",
-   "time": "12:24",
-   "price": 46,
-   "holes": 18,
-   "source": "foreup",
-   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
-   "note": "walking rate"
   },
   {
    "course": "Whispering Firs Golf Course",
@@ -11039,16 +10790,6 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/598-high-cedars-golf-club/search",
-   "note": ""
-  },
-  {
-   "course": "Lake Spanaway Golf Course",
-   "day": "2026-12-13",
-   "time": "12:30",
-   "price": 53.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/16038-lake-spanaway-golf-course/search",
    "note": ""
   },
   {
@@ -11292,6 +11033,16 @@
    "note": ""
   },
   {
+   "course": "Lake Spanaway Golf Course",
+   "day": "2026-12-13",
+   "time": "12:40",
+   "price": 54.99,
+   "holes": 18,
+   "source": "golfnow",
+   "book_url": "https://www.golfnow.com/tee-times/facility/16038-lake-spanaway-golf-course/search",
+   "note": ""
+  },
+  {
    "course": "Salish Cliffs Golf Club",
    "day": "2026-12-13",
    "time": "12:40",
@@ -11505,7 +11256,7 @@
    "course": "Lake Spanaway Golf Course",
    "day": "2026-12-13",
    "time": "12:50",
-   "price": 53.99,
+   "price": 54.99,
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/16038-lake-spanaway-golf-course/search",
@@ -11619,16 +11370,6 @@
    "holes": 18,
    "source": "golfnow",
    "book_url": "https://www.golfnow.com/tee-times/facility/17868-legion-memorial-golf-course/search",
-   "note": ""
-  },
-  {
-   "course": "Lynnwood Golf Course",
-   "day": "2026-12-13",
-   "time": "12:52",
-   "price": 46.99,
-   "holes": 18,
-   "source": "golfnow",
-   "book_url": "https://www.golfnow.com/tee-times/facility/17869-lynnwood-golf-course/search",
    "note": ""
   },
   {
