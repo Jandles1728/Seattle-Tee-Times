@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T15:22:17.438649-08:00",
+ "updated": "2026-12-15T09:00:00.359248-08:00",
  "errors": [
   "GolfNow search 2026-12-19: 403 Client Error: Forbidden for url: https://www.golfnow.com/api/tee-times/courses-near-me",
   "GolfNow search 2026-12-20: 403 Client Error: Forbidden for url: https://www.golfnow.com/api/tee-times/courses-near-me",
@@ -20,16 +20,6 @@
   "Chronogolf Snohomish Golf Course: 403 Client Error: Forbidden"
  ],
  "times": [
-  {
-   "course": "The Home Course",
-   "day": "2026-12-19",
-   "time": "11:30",
-   "price": 46,
-   "holes": 18,
-   "source": "foreup",
-   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
-   "note": "walking rate"
-  },
   {
    "course": "The Home Course",
    "day": "2026-12-19",
@@ -323,28 +313,8 @@
   {
    "course": "The Home Course",
    "day": "2026-12-27",
-   "time": "10:54",
-   "price": 64,
-   "holes": 18,
-   "source": "foreup",
-   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
-   "note": "walking rate"
-  },
-  {
-   "course": "The Home Course",
-   "day": "2026-12-27",
    "time": "11:21",
    "price": 64,
-   "holes": 18,
-   "source": "foreup",
-   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
-   "note": "walking rate"
-  },
-  {
-   "course": "The Home Course",
-   "day": "2026-12-27",
-   "time": "11:39",
-   "price": 46,
    "holes": 18,
    "source": "foreup",
    "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
