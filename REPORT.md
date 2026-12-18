@@ -1,33 +1,33 @@
 # Weekend tee times — foursome, 8:00a–2:00p
-_Updated Thu Dec 17, 6:07 PM Pacific. Prices are per player as each site shows them._
+_Updated Fri Dec 18, 12:07 AM Pacific. Prices are per player as each site shows them._
 
 ## Saturday, December 19
-**Weather (8a–2p):** 42–43°F, 86% rain, wind to 8 mph, Light Rain
+**Weather (8a–2p):** 42–44°F, 57% rain, wind to 6 mph, Chance Light Rain
 
 | Course | Open times | From | Book |
 |---|---|---|---|
 | The Home Course | 8:48a, 8:57a, 9:15a, 9:33a, 10:00a, 10:09a, 10:27a, 10:54a … +11 | $39 | [foreup](https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes) |
 
 ## Sunday, December 20
-**Weather (8a–2p):** 38–40°F, 82% rain, wind to 10 mph, Light Rain
+**Weather (8a–2p):** 38–40°F, 71% rain, wind to 9 mph, Light Rain Likely
 
 | Course | Open times | From | Book |
 |---|---|---|---|
-| The Home Course | 8:39a, 8:57a, 10:09a, 11:30a, 11:39a, 11:57a, 1:09p, 1:18p … +4 | $39 | [foreup](https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes) |
+| The Home Course | 8:39a, 8:57a, 11:30a, 11:39a, 11:57a, 1:09p, 1:18p, 1:27p … +3 | $39 | [foreup](https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes) |
 
 ## Saturday, December 26
 **Weather (8a–2p):** forecast not out yet
 
 | Course | Open times | From | Book |
 |---|---|---|---|
-| The Home Course | 10:09a, 12:33p, 12:42p, 12:51p, 1:00p, 1:09p, 1:18p, 1:27p … +3 | $39 | [foreup](https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes) |
+| The Home Course | 12:33p, 12:42p, 12:51p, 1:00p, 1:09p, 1:18p, 1:27p, 1:36p … +2 | $39 | [foreup](https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes) |
 
 ## Sunday, December 27
 **Weather (8a–2p):** forecast not out yet
 
 | Course | Open times | From | Book |
 |---|---|---|---|
-| The Home Course | 11:57a, 12:06p, 12:15p, 12:24p, 12:33p, 12:42p, 12:51p, 1:00p … +6 | $39 | [foreup](https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes) |
+| The Home Course | 12:06p, 12:15p, 12:24p, 12:33p, 12:42p, 12:51p, 1:00p, 1:09p … +5 | $39 | [foreup](https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes) |
 
 <details><summary>Sources that failed this run</summary>
 
