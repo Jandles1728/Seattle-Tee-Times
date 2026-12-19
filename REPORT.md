@@ -1,17 +1,17 @@
 # Weekend tee times — foursome, 8:00a–2:00p
-_Updated Sat Dec 19, 10:47 AM Pacific. Prices are per player as each site shows them._
+_Updated Sat Dec 19, 2:00 PM Pacific. Prices are per player as each site shows them._
 
 ## Saturday, December 19
-**Weather (8a–2p):** 42–44°F, 33% rain, wind to 6 mph, Chance Light Rain
+**Weather (8a–2p):** 43–44°F, 17% rain, wind to 3 mph, Mostly Cloudy
 
 _No open foursome times found._
 
 ## Sunday, December 20
-**Weather (8a–2p):** 38–38°F, 64% rain, wind to 12 mph, Rain And Snow Likely
+**Weather (8a–2p):** 38–38°F, 83% rain, wind to 13 mph, Rain And Snow Likely
 
 | Course | Open times | From | Book |
 |---|---|---|---|
-| The Home Course | 8:03a, 8:39a, 8:48a, 8:57a, 9:15a, 9:24a, 9:42a, 9:51a … +16 | $39 | [foreup](https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes) |
+| The Home Course | 8:03a, 8:21a, 8:39a, 8:48a, 8:57a, 9:15a, 9:24a, 9:42a … +17 | $39 | [foreup](https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes) |
 
 ## Saturday, December 26
 **Weather (8a–2p):** forecast not out yet
