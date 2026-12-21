@@ -1,10 +1,10 @@
 {
- "updated": "2026-12-20T13:28:28.392937-08:00",
+ "updated": "2026-12-20T16:40:17.854984-08:00",
  "errors": [
-  "GolfNow search 2026-12-20: 403 Client Error: Forbidden for url: https://www.golfnow.com/api/tee-times/courses-near-me",
   "GolfNow search 2026-12-26: 403 Client Error: Forbidden for url: https://www.golfnow.com/api/tee-times/courses-near-me",
   "GolfNow search 2026-12-27: 403 Client Error: Forbidden for url: https://www.golfnow.com/api/tee-times/courses-near-me",
   "GolfNow search 2027-01-02: 403 Client Error: Forbidden for url: https://www.golfnow.com/api/tee-times/courses-near-me",
+  "GolfNow search 2027-01-03: 403 Client Error: Forbidden for url: https://www.golfnow.com/api/tee-times/courses-near-me",
   "Chronogolf Golf Club at Newcastle: 403 Client Error: Forbidden",
   "Chronogolf Gold Mountain: 403 Client Error: Forbidden",
   "Chronogolf Meadow Park: 403 Client Error: Forbidden",
@@ -20,6 +20,16 @@
   "Chronogolf Snohomish Golf Course: 403 Client Error: Forbidden"
  ],
  "times": [
+  {
+   "course": "The Home Course",
+   "day": "2026-12-26",
+   "time": "09:15",
+   "price": 64,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
   {
    "course": "The Home Course",
    "day": "2026-12-26",
@@ -353,6 +363,266 @@
   {
    "course": "The Home Course",
    "day": "2027-01-02",
+   "time": "13:54",
+   "price": 39,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
+  {
+   "course": "The Home Course",
+   "day": "2027-01-03",
+   "time": "09:06",
+   "price": 64,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
+  {
+   "course": "The Home Course",
+   "day": "2027-01-03",
+   "time": "09:15",
+   "price": 64,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
+  {
+   "course": "The Home Course",
+   "day": "2027-01-03",
+   "time": "09:24",
+   "price": 64,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
+  {
+   "course": "The Home Course",
+   "day": "2027-01-03",
+   "time": "09:42",
+   "price": 64,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
+  {
+   "course": "The Home Course",
+   "day": "2027-01-03",
+   "time": "09:51",
+   "price": 64,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
+  {
+   "course": "The Home Course",
+   "day": "2027-01-03",
+   "time": "10:00",
+   "price": 64,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
+  {
+   "course": "The Home Course",
+   "day": "2027-01-03",
+   "time": "10:09",
+   "price": 64,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
+  {
+   "course": "The Home Course",
+   "day": "2027-01-03",
+   "time": "10:27",
+   "price": 64,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
+  {
+   "course": "The Home Course",
+   "day": "2027-01-03",
+   "time": "10:54",
+   "price": 64,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
+  {
+   "course": "The Home Course",
+   "day": "2027-01-03",
+   "time": "11:03",
+   "price": 64,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
+  {
+   "course": "The Home Course",
+   "day": "2027-01-03",
+   "time": "11:12",
+   "price": 64,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
+  {
+   "course": "The Home Course",
+   "day": "2027-01-03",
+   "time": "11:48",
+   "price": 46,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
+  {
+   "course": "The Home Course",
+   "day": "2027-01-03",
+   "time": "11:57",
+   "price": 46,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
+  {
+   "course": "The Home Course",
+   "day": "2027-01-03",
+   "time": "12:06",
+   "price": 46,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
+  {
+   "course": "The Home Course",
+   "day": "2027-01-03",
+   "time": "12:15",
+   "price": 46,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
+  {
+   "course": "The Home Course",
+   "day": "2027-01-03",
+   "time": "12:24",
+   "price": 46,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
+  {
+   "course": "The Home Course",
+   "day": "2027-01-03",
+   "time": "12:33",
+   "price": 46,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
+  {
+   "course": "The Home Course",
+   "day": "2027-01-03",
+   "time": "12:42",
+   "price": 46,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
+  {
+   "course": "The Home Course",
+   "day": "2027-01-03",
+   "time": "12:51",
+   "price": 46,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
+  {
+   "course": "The Home Course",
+   "day": "2027-01-03",
+   "time": "13:00",
+   "price": 46,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
+  {
+   "course": "The Home Course",
+   "day": "2027-01-03",
+   "time": "13:09",
+   "price": 46,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
+  {
+   "course": "The Home Course",
+   "day": "2027-01-03",
+   "time": "13:18",
+   "price": 46,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
+  {
+   "course": "The Home Course",
+   "day": "2027-01-03",
+   "time": "13:27",
+   "price": 46,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
+  {
+   "course": "The Home Course",
+   "day": "2027-01-03",
+   "time": "13:36",
+   "price": 39,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
+  {
+   "course": "The Home Course",
+   "day": "2027-01-03",
+   "time": "13:45",
+   "price": 39,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
+  {
+   "course": "The Home Course",
+   "day": "2027-01-03",
    "time": "13:54",
    "price": 39,
    "holes": 18,
