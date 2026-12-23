@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T06:50:18.868739-08:00",
+ "updated": "2026-12-23T12:35:16.631118-08:00",
  "errors": [
   "GolfNow search 2026-12-26: 403 Client Error: Forbidden for url: https://www.golfnow.com/api/tee-times/courses-near-me",
   "GolfNow search 2026-12-27: 403 Client Error: Forbidden for url: https://www.golfnow.com/api/tee-times/courses-near-me",
