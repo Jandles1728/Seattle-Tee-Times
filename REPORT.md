@@ -1,5 +1,5 @@
 # Weekend tee times — foursome, 8:00a–2:00p
-_Updated Tue Dec 22, 4:41 PM Pacific. Prices are per player as each site shows them._
+_Updated Tue Dec 22, 11:06 PM Pacific. Prices are per player as each site shows them._
 
 ## Saturday, December 26
 **Weather (8a–2p):** 43–47°F, 55% rain, wind to 10 mph, Light Rain Likely
