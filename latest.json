@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23T16:46:12.457565-08:00",
+ "updated": "2026-12-23T23:19:28.927661-08:00",
  "errors": [
   "GolfNow search 2026-12-26: 403 Client Error: Forbidden for url: https://www.golfnow.com/api/tee-times/courses-near-me",
   "GolfNow search 2026-12-27: 403 Client Error: Forbidden for url: https://www.golfnow.com/api/tee-times/courses-near-me",
@@ -20,6 +20,16 @@
   "Chronogolf Snohomish Golf Course: 403 Client Error: Forbidden"
  ],
  "times": [
+  {
+   "course": "The Home Course",
+   "day": "2026-12-26",
+   "time": "11:12",
+   "price": 64,
+   "holes": 18,
+   "source": "foreup",
+   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
+   "note": "walking rate"
+  },
   {
    "course": "The Home Course",
    "day": "2026-12-26",
@@ -113,16 +123,6 @@
   {
    "course": "The Home Course",
    "day": "2026-12-27",
-   "time": "12:33",
-   "price": 46,
-   "holes": 18,
-   "source": "foreup",
-   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
-   "note": "walking rate"
-  },
-  {
-   "course": "The Home Course",
-   "day": "2026-12-27",
    "time": "12:51",
    "price": 46,
    "holes": 18,
@@ -195,16 +195,6 @@
    "day": "2026-12-27",
    "time": "13:54",
    "price": 39,
-   "holes": 18,
-   "source": "foreup",
-   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
-   "note": "walking rate"
-  },
-  {
-   "course": "The Home Course",
-   "day": "2027-01-02",
-   "time": "12:06",
-   "price": 46,
    "holes": 18,
    "source": "foreup",
    "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
@@ -344,16 +334,6 @@
    "course": "The Home Course",
    "day": "2027-01-03",
    "time": "09:24",
-   "price": 64,
-   "holes": 18,
-   "source": "foreup",
-   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
-   "note": "walking rate"
-  },
-  {
-   "course": "The Home Course",
-   "day": "2027-01-03",
-   "time": "10:27",
    "price": 64,
    "holes": 18,
    "source": "foreup",
