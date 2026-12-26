@@ -1,17 +1,12 @@
 # Weekend tee times — foursome, 8:00a–2:00p
-_Updated Sat Dec 26, 11:04 AM Pacific. Prices are per player as each site shows them._
-
-## Saturday, December 26
-**Weather (8a–2p):** 45–46°F, 91% rain, wind to 13 mph, Chance Light Rain
-
-_No open foursome times found._
+_Updated Sat Dec 26, 2:44 PM Pacific. Prices are per player as each site shows them._
 
 ## Sunday, December 27
 **Weather (8a–2p):** 44–49°F, 18% rain, wind to 7 mph, Slight Chance Light Rain
 
 | Course | Open times | From | Book |
 |---|---|---|---|
-| The Home Course | 11:03a, 12:15p, 12:51p, 1:09p, 1:18p, 1:27p, 1:36p, 1:45p … +1 | $39 | [foreup](https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes) |
+| The Home Course | 1:18p, 1:27p, 1:36p, 1:45p, 1:54p | $39 | [foreup](https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes) |
 
 ## Saturday, January 2
 **Weather (8a–2p):** forecast not out yet
@@ -27,12 +22,19 @@ _No open foursome times found._
 |---|---|---|---|
 | The Home Course | 11:12a, 11:48a, 11:57a, 12:06p, 12:15p, 12:24p, 12:33p, 12:42p … +8 | $39 | [foreup](https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes) |
 
+## Saturday, January 9
+**Weather (8a–2p):** forecast not out yet
+
+| Course | Open times | From | Book |
+|---|---|---|---|
+| The Home Course | 8:21a, 8:39a, 8:48a, 8:57a, 10:09a, 10:18a, 10:45a, 10:54a … +15 | $39 | [foreup](https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes) |
+
 <details><summary>Sources that failed this run</summary>
 
-- GolfNow search 2026-12-26: 403 Client Error: Forbidden for url: https://www.golfnow.com/api/tee-times/courses-near-me
 - GolfNow search 2026-12-27: 403 Client Error: Forbidden for url: https://www.golfnow.com/api/tee-times/courses-near-me
 - GolfNow search 2027-01-02: 403 Client Error: Forbidden for url: https://www.golfnow.com/api/tee-times/courses-near-me
 - GolfNow search 2027-01-03: 403 Client Error: Forbidden for url: https://www.golfnow.com/api/tee-times/courses-near-me
+- GolfNow search 2027-01-09: 403 Client Error: Forbidden for url: https://www.golfnow.com/api/tee-times/courses-near-me
 - Chronogolf Golf Club at Newcastle: 403 Client Error: Forbidden
 - Chronogolf Gold Mountain: 403 Client Error: Forbidden
 - Chronogolf Meadow Park: 403 Client Error: Forbidden
