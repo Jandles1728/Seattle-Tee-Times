@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26T18:27:40.735540-08:00",
+ "updated": "2026-12-27T01:21:43.414339-08:00",
  "errors": [
   "GolfNow search 2026-12-27: 403 Client Error: Forbidden for url: https://www.golfnow.com/api/tee-times/courses-near-me",
   "GolfNow search 2027-01-02: 403 Client Error: Forbidden for url: https://www.golfnow.com/api/tee-times/courses-near-me",
@@ -35,16 +35,6 @@
    "day": "2026-12-27",
    "time": "13:27",
    "price": 46,
-   "holes": 18,
-   "source": "foreup",
-   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
-   "note": "walking rate"
-  },
-  {
-   "course": "The Home Course",
-   "day": "2026-12-27",
-   "time": "13:36",
-   "price": 39,
    "holes": 18,
    "source": "foreup",
    "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
@@ -155,16 +145,6 @@
    "day": "2027-01-02",
    "time": "13:54",
    "price": 39,
-   "holes": 18,
-   "source": "foreup",
-   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
-   "note": "walking rate"
-  },
-  {
-   "course": "The Home Course",
-   "day": "2027-01-03",
-   "time": "11:48",
-   "price": 46,
    "holes": 18,
    "source": "foreup",
    "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
@@ -334,16 +314,6 @@
    "course": "The Home Course",
    "day": "2027-01-09",
    "time": "08:57",
-   "price": 64,
-   "holes": 18,
-   "source": "foreup",
-   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
-   "note": "walking rate"
-  },
-  {
-   "course": "The Home Course",
-   "day": "2027-01-09",
-   "time": "10:09",
    "price": 64,
    "holes": 18,
    "source": "foreup",
