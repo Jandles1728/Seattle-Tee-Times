@@ -1,10 +1,5 @@
 # Weekend tee times — foursome, 8:00a–2:00p
-_Updated Sun Dec 27, 12:58 PM Pacific. Prices are per player as each site shows them._
-
-## Sunday, December 27
-**Weather (8a–2p):** 48–49°F, 13% rain, wind to 7 mph, Mostly Cloudy
-
-_No open foursome times found._
+_Updated Sun Dec 27, 4:55 PM Pacific. Prices are per player as each site shows them._
 
 ## Saturday, January 2
 **Weather (8a–2p):** 42–47°F, 18% rain, wind to 5 mph, Slight Chance Light Rain
@@ -25,14 +20,21 @@ _No open foursome times found._
 
 | Course | Open times | From | Book |
 |---|---|---|---|
-| The Home Course | 8:39a, 8:48a, 8:57a, 10:18a, 10:45a, 11:48a, 11:57a, 12:06p … +12 | $39 | [foreup](https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes) |
+| The Home Course | 10:18a, 10:45a, 11:48a, 11:57a, 12:06p, 12:15p, 12:24p, 12:33p … +9 | $39 | [foreup](https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes) |
+
+## Sunday, January 10
+**Weather (8a–2p):** forecast not out yet
+
+| Course | Open times | From | Book |
+|---|---|---|---|
+| The Home Course | 8:57a, 9:06a, 9:15a, 9:24a, 9:33a, 9:51a, 10:00a, 10:18a … +19 | $39 | [foreup](https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes) |
 
 <details><summary>Sources that failed this run</summary>
 
-- GolfNow search 2026-12-27: 403 Client Error: Forbidden for url: https://www.golfnow.com/api/tee-times/courses-near-me
 - GolfNow search 2027-01-02: 403 Client Error: Forbidden for url: https://www.golfnow.com/api/tee-times/courses-near-me
 - GolfNow search 2027-01-03: 403 Client Error: Forbidden for url: https://www.golfnow.com/api/tee-times/courses-near-me
 - GolfNow search 2027-01-09: 403 Client Error: Forbidden for url: https://www.golfnow.com/api/tee-times/courses-near-me
+- GolfNow search 2027-01-10: 403 Client Error: Forbidden for url: https://www.golfnow.com/api/tee-times/courses-near-me
 - Chronogolf Golf Club at Newcastle: 403 Client Error: Forbidden
 - Chronogolf Gold Mountain: 403 Client Error: Forbidden
 - Chronogolf Meadow Park: 403 Client Error: Forbidden
