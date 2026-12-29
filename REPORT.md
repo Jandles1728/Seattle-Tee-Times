@@ -1,12 +1,12 @@
 # Weekend tee times — foursome, 8:00a–2:00p
-_Updated Mon Dec 28, 10:53 AM Pacific. Prices are per player as each site shows them._
+_Updated Mon Dec 28, 6:19 PM Pacific. Prices are per player as each site shows them._
 
 ## Saturday, January 2
 **Weather (8a–2p):** 42–45°F, 13% rain, wind to 5 mph, Partly Sunny
 
 | Course | Open times | From | Book |
 |---|---|---|---|
-| The Home Course | 12:42p, 12:51p, 1:00p, 1:09p, 1:18p, 1:27p, 1:36p, 1:45p … +1 | $39 | [foreup](https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes) |
+| The Home Course | 1:00p, 1:09p, 1:18p, 1:27p, 1:36p, 1:45p, 1:54p | $39 | [foreup](https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes) |
 
 ## Sunday, January 3
 **Weather (8a–2p):** 44–47°F, 72% rain, wind to 6 mph, Light Rain Likely
@@ -27,7 +27,7 @@ _Updated Mon Dec 28, 10:53 AM Pacific. Prices are per player as each site shows 
 
 | Course | Open times | From | Book |
 |---|---|---|---|
-| The Home Course | 9:15a, 9:24a, 9:51a, 10:00a, 10:18a, 10:54a, 11:21a, 11:30a … +15 | $39 | [foreup](https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes) |
+| The Home Course | 9:24a, 9:51a, 10:18a, 10:54a, 11:21a, 11:30a, 11:39a, 11:48a … +13 | $39 | [foreup](https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes) |
 
 <details><summary>Sources that failed this run</summary>
 
