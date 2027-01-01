@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01T03:45:26.441654-08:00",
+ "updated": "2027-01-01T11:44:42.501903-08:00",
  "errors": [
   "GolfNow search 2027-01-02: 403 Client Error: Forbidden for url: https://www.golfnow.com/api/tee-times/courses-near-me",
   "GolfNow search 2027-01-03: 403 Client Error: Forbidden for url: https://www.golfnow.com/api/tee-times/courses-near-me",
@@ -20,16 +20,6 @@
   "Chronogolf Snohomish Golf Course: 403 Client Error: Forbidden"
  ],
  "times": [
-  {
-   "course": "The Home Course",
-   "day": "2027-01-02",
-   "time": "13:00",
-   "price": 46,
-   "holes": 18,
-   "source": "foreup",
-   "book_url": "https://foreupsoftware.com/index.php/booking/21784/8863#/teetimes",
-   "note": "walking rate"
-  },
   {
    "course": "The Home Course",
    "day": "2027-01-02",
@@ -93,7 +83,7 @@
   {
    "course": "The Home Course",
    "day": "2027-01-03",
-   "time": "08:48",
+   "time": "08:57",
    "price": 64,
    "holes": 18,
    "source": "foreup",
